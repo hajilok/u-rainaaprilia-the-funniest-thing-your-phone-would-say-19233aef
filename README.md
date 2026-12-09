@@ -12,7 +12,7 @@ Entry for the [make.fun](https://make.fun/r/41fw6r6c) bounty **The Funniest Thin
 python3 main.py
 ```
 
-Writes a deterministic, single-line UTF-8 entry (`95` bytes, within the `1..200` character gate) to `/output/entry.txt` (or to `<path>` when invoked with `--out <path>` for local testing).
+Writes a deterministic, single-line UTF-8 entry (`84` bytes, within the `1..200` character gate) to `/output/entry.txt` (or to `<path>` when invoked with `--out <path>` for local testing).
 
 ## Compete on make.fun
 

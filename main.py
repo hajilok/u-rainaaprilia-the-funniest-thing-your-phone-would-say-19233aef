@@ -2,8 +2,8 @@ from pathlib import Path
 import sys
 
 ENTRY = (
-    "I fake 1%. It's the only time you dim my screen and whisper, "
-    '"Stay with me, we\'re almost home."'
+    'You texted "five minutes away" from home Wi-Fi, '
+    "so I shared your live location. Run."
 )
 
 
