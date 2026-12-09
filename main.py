@@ -2,8 +2,8 @@ from pathlib import Path
 import sys
 
 ENTRY = (
-    'Your $3 gas-station charger works fine. '
-    'I say "Accessory Not Supported" because I refuse to eat off the floor.'
+    "I fake 1%. It's the only time you dim my screen and whisper, "
+    '"Stay with me, we\'re almost home."'
 )
 
 
